@@ -26,13 +26,13 @@ Exploratory Data Analysis | KPI Analysis | Business Insights
 
 ## 📊 Featured Projects
 
-### 🛒 Superstore Sales Analysis
-End-to-end analysis of sales and profitability using Python, Pandas, Seaborn, Matplotlib and Power BI.
+### 🛒 [Superstore Sales Analysis](https://github.com/KaranNegi0909/Superstore-Sales-Analysis)
+End-to-end sales and profitability analysis using Python, Pandas, Seaborn, Matplotlib and Power BI.
 
-### 📦 Amazon Product Analysis
+### 📦 [Amazon Product Analysis](https://github.com/KaranNegi0909/Amazon-Product-Analysis)
 Analysis of Amazon product pricing, discounts, ratings and categories using Python, SQL, Power Query and Power BI.
 
-### 👥 HR Employee Attrition Analysis
+### 👥 [HR Employee Attrition Analysis](https://github.com/KaranNegi0909/HR-Employee-Attrition-Analysis)
 Analysis of employee attrition, salary, job roles, departments and workforce trends using Python, SQL and Power BI.
 
 ---
