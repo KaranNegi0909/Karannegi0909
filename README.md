@@ -1,16 +1,50 @@
-## Hi there 👋
+Hi, I'm Karan Negi 👋
 
-<!--
-**KaranNegi0909/Karannegi0909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst with a B.Com background and hands-on experience working with **Excel, SQL, Python and Power BI**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with raw data, cleaning and transforming it, performing exploratory data analysis, building dashboards and turning data into meaningful business insights.
+
+---
+
+## 🛠️ Skills
+
+**Data Analysis:**  
+Excel | SQL | Python | Pandas | NumPy
+
+**Data Visualization:**  
+Power BI | Matplotlib | Seaborn
+
+**Data Preparation:**  
+Power Query | Data Cleaning | Data Transformation
+
+**Analytics:**  
+Exploratory Data Analysis | KPI Analysis | Business Insights
+
+---
+
+## 📊 Featured Projects
+
+### 🛒 Superstore Sales Analysis
+End-to-end analysis of sales and profitability using Python, Pandas, Seaborn, Matplotlib and Power BI.
+
+### 📦 Amazon Product Analysis
+Analysis of Amazon product pricing, discounts, ratings and categories using Python, SQL, Power Query and Power BI.
+
+### 👥 HR Employee Attrition Analysis
+Analysis of employee attrition, salary, job roles, departments and workforce trends using Python, SQL and Power BI.
+
+---
+
+## 🎯 What I'm Looking For
+
+I am currently looking for an entry-level **Data Analyst** opportunity where I can apply my analytical skills, work with real-world data and continue learning from experienced professionals.
+
+📍 India | Open to Data Analyst Opportunities
+
+---
+
+## 🔗 Connect With Me
+
+**LinkedIn:** [Karan Negi](https://www.linkedin.com/in/karannegida/)
